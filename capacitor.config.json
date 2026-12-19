@@ -1,0 +1,6 @@
+{
+  "appId": "com.finora.health",
+  "appName": "Finora",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
